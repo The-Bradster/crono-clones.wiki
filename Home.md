@@ -3,6 +3,10 @@ Chrono Clones
 # Gameplay
 ## Character and Abilities
 ### Character
+#### Sprite
+##### 8-bit sprite with a "time" themed aesthetic (like Nozdormu), very long hair (possibly different hair lengths for each clone?). yellow and bronze themed robes, basically a wizard fit.
+#### Weapon
+##### chrono sword - just a badass looking time sword with a golden hilt and gold engraved symbols
 ### Abilities
 #### Jump (spacebar)
 ##### simple platformer jump, go up, then go down.
@@ -14,6 +18,8 @@ Chrono Clones
 ##### press (e) to rewind to the start of the level, leaving a clone that mimics your exact movements from before the rewind
 #### Reset (r)
 ##### press (r) to fully reset the level deleting all clones
+## Levels
+## Enemies
 # Ui
 # Music
 
